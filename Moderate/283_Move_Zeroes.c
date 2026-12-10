@@ -7,8 +7,10 @@
  * Space Complexity: O(1)
  */
 
+#ifdef LOCAL_TEST
 #include <stdio.h>
 #include <assert.h>
+#endif
 
 // --- LeetCode Solution ---
 void moveZeroes(int* nums, int numsSize) {
@@ -26,6 +28,7 @@ void moveZeroes(int* nums, int numsSize) {
 }
 // -------------------------
 
+#ifdef LOCAL_TEST
 int main(void) {
     int nums1[] = {0, 1, 0, 3, 12};
     moveZeroes(nums1, 5);
@@ -38,3 +41,4 @@ int main(void) {
     printf("283. Move Zeroes: All tests passed!\n");
     return 0;
 }
+#endif

@@ -7,8 +7,10 @@
  * Space Complexity: O(1)
  */
 
+#ifdef LOCAL_TEST
 #include <stdio.h>
 #include <assert.h>
+#endif
 
 // --- LeetCode Solution ---
 int findNumbers(int* nums, int numsSize) {
@@ -30,6 +32,7 @@ int findNumbers(int* nums, int numsSize) {
 }
 // -------------------------
 
+#ifdef LOCAL_TEST
 int main(void) {
     int nums1[] = {12, 345, 2, 6, 7896};
     assert(findNumbers(nums1, 5) == 2);
@@ -40,3 +43,4 @@ int main(void) {
     printf("1295. Find Numbers with Even Number of Digits: All tests passed!\n");
     return 0;
 }
+#endif

@@ -7,8 +7,10 @@
  * Space Complexity: O(1)
  */
 
+#ifdef LOCAL_TEST
 #include <stdio.h>
 #include <assert.h>
+#endif
 
 // --- LeetCode Solution ---
 int missingNumber(int* nums, int numsSize) {
@@ -23,6 +25,7 @@ int missingNumber(int* nums, int numsSize) {
 }
 // -------------------------
 
+#ifdef LOCAL_TEST
 int main(void) {
     int nums1[] = {3, 0, 1};
     assert(missingNumber(nums1, 3) == 2);
@@ -36,3 +39,4 @@ int main(void) {
     printf("268. Missing Number: All tests passed!\n");
     return 0;
 }
+#endif

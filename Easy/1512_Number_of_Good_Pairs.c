@@ -7,8 +7,10 @@
  * Space Complexity: O(1)
  */
 
+#ifdef LOCAL_TEST
 #include <stdio.h>
 #include <assert.h>
+#endif
 
 // --- LeetCode Solution ---
 int numIdenticalPairs(int* nums, int numsSize) {
@@ -26,6 +28,7 @@ int numIdenticalPairs(int* nums, int numsSize) {
 }
 // -------------------------
 
+#ifdef LOCAL_TEST
 int main(void) {
     int nums1[] = {1, 2, 3, 1, 1, 3};
     assert(numIdenticalPairs(nums1, 6) == 4);
@@ -39,3 +42,4 @@ int main(void) {
     printf("1512. Number of Good Pairs: All tests passed!\n");
     return 0;
 }
+#endif

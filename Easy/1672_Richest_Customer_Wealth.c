@@ -7,8 +7,10 @@
  * Space Complexity: O(1)
  */
 
+#ifdef LOCAL_TEST
 #include <stdio.h>
 #include <assert.h>
+#endif
 
 // --- LeetCode Solution ---
 int maximumWealth(int** accounts, int accountsSize, int* accountsColSize) {
@@ -28,6 +30,7 @@ int maximumWealth(int** accounts, int accountsSize, int* accountsColSize) {
 }
 // -------------------------
 
+#ifdef LOCAL_TEST
 int main(void) {
     int r0[] = {1, 2, 3};
     int r1[] = {3, 2, 1};
@@ -45,3 +48,4 @@ int main(void) {
     printf("1672. Richest Customer Wealth: All tests passed!\n");
     return 0;
 }
+#endif

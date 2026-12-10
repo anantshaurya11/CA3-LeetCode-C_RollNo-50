@@ -7,9 +7,12 @@
  * Space Complexity: O(1) auxiliary (excluding output)
  */
 
-#include <stdio.h>
 #include <stdlib.h>
+
+#ifdef LOCAL_TEST
+#include <stdio.h>
 #include <assert.h>
+#endif
 
 // --- LeetCode Solution ---
 static int cmpInt(const void* a, const void* b) {
@@ -102,6 +105,7 @@ int** threeSum(int* nums, int numsSize, int* returnSize, int** returnColumnSizes
 }
 // -------------------------
 
+#ifdef LOCAL_TEST
 int main(void) {
     int nums1[] = {-1, 0, 1, 2, -1, -4};
     int returnSize = 0;
@@ -127,3 +131,4 @@ int main(void) {
     printf("15. 3Sum: All tests passed!\n");
     return 0;
 }
+#endif

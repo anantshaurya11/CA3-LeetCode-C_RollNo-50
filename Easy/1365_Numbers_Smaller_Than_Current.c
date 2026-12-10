@@ -7,9 +7,12 @@
  * Space Complexity: O(n) for output array
  */
 
-#include <stdio.h>
 #include <stdlib.h>
+
+#ifdef LOCAL_TEST
+#include <stdio.h>
 #include <assert.h>
+#endif
 
 // --- LeetCode Solution ---
 /**
@@ -37,6 +40,7 @@ int* smallerNumbersThanCurrent(int* nums, int numsSize, int* returnSize) {
 }
 // -------------------------
 
+#ifdef LOCAL_TEST
 int main(void) {
     int nums[] = {8, 1, 2, 2, 3};
     int size = 0;
@@ -48,3 +52,4 @@ int main(void) {
     printf("1365. How Many Numbers Are Smaller Than the Current Number: All tests passed!\n");
     return 0;
 }
+#endif

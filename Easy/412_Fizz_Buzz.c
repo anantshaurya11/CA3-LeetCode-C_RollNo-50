@@ -10,7 +10,10 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+
+#ifdef LOCAL_TEST
 #include <assert.h>
+#endif
 
 // --- LeetCode Solution ---
 /**
@@ -41,6 +44,7 @@ char** fizzBuzz(int n, int* returnSize) {
 }
 // -------------------------
 
+#ifdef LOCAL_TEST
 int main(void) {
     int size = 0;
     char** res = fizzBuzz(15, &size);
@@ -58,3 +62,4 @@ int main(void) {
     printf("412. Fizz Buzz: All tests passed!\n");
     return 0;
 }
+#endif

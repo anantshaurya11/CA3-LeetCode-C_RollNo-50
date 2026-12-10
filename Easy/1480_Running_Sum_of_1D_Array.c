@@ -7,9 +7,12 @@
  * Space Complexity: O(n) for output array
  */
 
-#include <stdio.h>
 #include <stdlib.h>
+
+#ifdef LOCAL_TEST
+#include <stdio.h>
 #include <assert.h>
+#endif
 
 // --- LeetCode Solution ---
 /**
@@ -33,6 +36,7 @@ int* runningSum(int* nums, int numsSize, int* returnSize) {
 }
 // -------------------------
 
+#ifdef LOCAL_TEST
 int main(void) {
     int nums[] = {1, 2, 3, 4};
     int size = 0;
@@ -50,3 +54,4 @@ int main(void) {
     printf("1480. Running Sum of 1D Array: All tests passed!\n");
     return 0;
 }
+#endif

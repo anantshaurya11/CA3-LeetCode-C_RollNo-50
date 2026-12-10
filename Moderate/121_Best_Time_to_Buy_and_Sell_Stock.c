@@ -7,8 +7,10 @@
  * Space Complexity: O(1)
  */
 
+#ifdef LOCAL_TEST
 #include <stdio.h>
 #include <assert.h>
+#endif
 
 // --- LeetCode Solution ---
 int maxProfit(int* prices, int pricesSize) {
@@ -34,6 +36,7 @@ int maxProfit(int* prices, int pricesSize) {
 }
 // -------------------------
 
+#ifdef LOCAL_TEST
 int main(void) {
     int prices1[] = {7, 1, 5, 3, 6, 4};
     assert(maxProfit(prices1, 6) == 5);
@@ -44,3 +47,4 @@ int main(void) {
     printf("121. Best Time to Buy and Sell Stock: All tests passed!\n");
     return 0;
 }
+#endif

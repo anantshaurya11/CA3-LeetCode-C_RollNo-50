@@ -7,11 +7,14 @@
  * Space Complexity: O(1)
  */
 
-#include <stdio.h>
 #include <stdbool.h>
 #include <string.h>
 #include <ctype.h>
+
+#ifdef LOCAL_TEST
+#include <stdio.h>
 #include <assert.h>
+#endif
 
 // --- LeetCode Solution ---
 bool isPalindrome(char* s) {
@@ -37,6 +40,7 @@ bool isPalindrome(char* s) {
 }
 // -------------------------
 
+#ifdef LOCAL_TEST
 int main(void) {
     assert(isPalindrome("A man, a plan, a canal: Panama") == true);
     assert(isPalindrome("race a car") == false);
@@ -45,3 +49,4 @@ int main(void) {
     printf("125. Valid Palindrome: All tests passed!\n");
     return 0;
 }
+#endif

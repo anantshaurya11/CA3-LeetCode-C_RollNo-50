@@ -7,10 +7,13 @@
  * Space Complexity: O(1) auxiliary (ignoring qsort stack)
  */
 
-#include <stdio.h>
 #include <stdlib.h>
 #include <stdbool.h>
+
+#ifdef LOCAL_TEST
+#include <stdio.h>
 #include <assert.h>
+#endif
 
 // --- LeetCode Solution ---
 static int cmpInt(const void* a, const void* b) {
@@ -36,6 +39,7 @@ bool containsDuplicate(int* nums, int numsSize) {
 }
 // -------------------------
 
+#ifdef LOCAL_TEST
 int main(void) {
     int nums1[] = {1, 2, 3, 1};
     assert(containsDuplicate(nums1, 4) == true);
@@ -49,3 +53,4 @@ int main(void) {
     printf("217. Contains Duplicate: All tests passed!\n");
     return 0;
 }
+#endif

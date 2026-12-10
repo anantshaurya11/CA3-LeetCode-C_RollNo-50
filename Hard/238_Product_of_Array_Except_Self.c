@@ -7,9 +7,12 @@
  * Space Complexity: O(1) auxiliary (excluding output array)
  */
 
-#include <stdio.h>
 #include <stdlib.h>
+
+#ifdef LOCAL_TEST
+#include <stdio.h>
 #include <assert.h>
+#endif
 
 // --- LeetCode Solution ---
 /**
@@ -38,6 +41,7 @@ int* productExceptSelf(int* nums, int numsSize, int* returnSize) {
 }
 // -------------------------
 
+#ifdef LOCAL_TEST
 int main(void) {
     int nums1[] = {1, 2, 3, 4};
     int size = 0;
@@ -55,3 +59,4 @@ int main(void) {
     printf("238. Product of Array Except Self: All tests passed!\n");
     return 0;
 }
+#endif

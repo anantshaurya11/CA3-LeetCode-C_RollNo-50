@@ -44,6 +44,8 @@ CA3 assignment repository containing **16 LeetCode problem solutions written in 
 
 ## Compile & Run Locally
 
+Each file can be copy-pasted directly into LeetCode without `main()` conflicts. To compile and run the local test cases:
+
 ```bash
-gcc -std=c11 -Wall -Wextra -Werror Easy/2235_Add_Two_Integers.c -o test_bin -lm && ./test_bin
+gcc -DLOCAL_TEST -std=c11 -Wall -Wextra -Werror Easy/2235_Add_Two_Integers.c -o test_bin -lm && ./test_bin
 ```

@@ -7,9 +7,12 @@
  * Space Complexity: O(n)
  */
 
-#include <stdio.h>
 #include <stdlib.h>
+
+#ifdef LOCAL_TEST
+#include <stdio.h>
 #include <assert.h>
+#endif
 
 // --- LeetCode Solution ---
 /**
@@ -32,6 +35,7 @@ int* getConcatenation(int* nums, int numsSize, int* returnSize) {
 }
 // -------------------------
 
+#ifdef LOCAL_TEST
 int main(void) {
     int nums[] = {1, 2, 1};
     int size = 0;
@@ -44,3 +48,4 @@ int main(void) {
     printf("1929. Concatenation of Array: All tests passed!\n");
     return 0;
 }
+#endif

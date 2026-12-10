@@ -7,10 +7,13 @@
  * Space Complexity: O(1)
  */
 
-#include <stdio.h>
 #include <stdlib.h>
+
+#ifdef LOCAL_TEST
+#include <stdio.h>
 #include <math.h>
 #include <assert.h>
+#endif
 
 // --- LeetCode Solution ---
 /**
@@ -29,6 +32,7 @@ double* convertTemperature(double celsius, int* returnSize) {
 }
 // -------------------------
 
+#ifdef LOCAL_TEST
 int main(void) {
     int size = 0;
     double* res1 = convertTemperature(36.50, &size);
@@ -46,3 +50,4 @@ int main(void) {
     printf("2469. Convert the Temperature: All tests passed!\n");
     return 0;
 }
+#endif
