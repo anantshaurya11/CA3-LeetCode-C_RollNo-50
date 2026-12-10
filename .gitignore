@@ -1,0 +1,12 @@
+# Compiled binaries & build artifacts
+*.out
+*.exe
+*.o
+*.dSYM/
+a.out
+test_bin
+
+# OS / Editor files
+.DS_Store
+.vscode/
+.idea/
